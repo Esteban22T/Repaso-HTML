@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Press Start 2P", cursive;
+}
+
+body {
+  background-color: #111;
+  color: #eee;
+}
+
+header {
+  background: linear-gradient(90deg, #000000, #0300be);
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+}
+
+nav {
+  background-color: #222;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #0f4ed8;
+}
+
+nav ul li a:hover {
+  color: #acacacc4;
+}
+
+.card {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #1c1c1c;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+main {
+  font-family: "Bitcount Grid Double", system-ui;
+  padding: 30px;
+  background-color: rgb(130, 189, 189);
+}
+
+.card {
+  max-width: 900px;
+  margin: 40px auto;
+  background-color: #1c1c1c;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+.card img {
+  max-width: 100%;
+  margin-top: 15px;
+}
+
+.banner {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(6, 46, 107, 0.6)),
+    url("https://images.unsplash.com/photo-1511512578047-dfb367046420");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 300px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner h2 {
+  font-size: 2.5rem;
+  color: #fff;
+  text-shadow: 3px 3px 6px #000;
+  -webkit-text-stroke: 1px #000;
+}
+
+.contacto h2 {
+  text-align: center;
+  padding-top: 30px;
+}
+
+.contacto form {
+  width: 60%;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #1114a8;
+}
+
+.contacto label {
+  display: block;
+  margin-top: 15px;
+}
+
+.contacto input,
+.contacto textarea {
+  width: 100%;
+  margin-top: 5px;
+  padding: 8px;
+}
+
+.contacto button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #1e45c5;
+  border: none;
+  cursor: pointer;
+}
+
+.contacto button:hover {
+  background-color: #7928ca;
+}
+
+.tabla-contenedor {
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th,
+table td {
+  border: 1px solid #555;
+  padding: 10px;
+  text-align: center;
+}
+
+table th {
+  background-color: #0b226e;
+}
+
+.informacion {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 25px;
+  background-color: #222;
+  border: 1px solid #000000;
+}
+
+
+.informacion h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.informacion p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+
+.informacion img {
+  max-width: 100%;
+  display: block;
+  margin: 20px auto;
+}
+
+footer {
+  background-color: #000;
+  text-align: center;
+  padding: 20px;
+}
